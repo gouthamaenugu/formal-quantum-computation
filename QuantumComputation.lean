@@ -58,6 +58,7 @@ public import QuantumComputation.QuantumHoareLogic.QMonad
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting.CostBounds
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting.Examples
+public import QuantumComputation.QuantumHoareLogic.ResourceCounting.GhostCounter
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting.Loops
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting.Lossless
 public import QuantumComputation.QuantumHoareLogic.ResourceCounting.PowerLawCost
